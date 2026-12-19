@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Christmas Letter for You ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- PASSWORD SCREEN -->
+    <section id="passwordScreen" class="screen">
+        <div class="password-card">
+            <div class="big-heart">❤️</div>
+            <h1>Letter para sayo Vi</h1>
+            <p>Hulaan mopo password HAHAH</p>
+
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Enter password"
+            >
+
+            <button onclick="checkPassword()">Unlock My Letter</button>
+            <p id="errorMessage"></p>
+            <small>Made with love HEHE 🎄</small>
+        </div>
+    </section>
+
+    <!-- ENVELOPE SCREEN -->
+    <section id="envelopeScreen" class="screen hidden">
+        <div class="envelope-container">
+            <p class="intro">You have a special letter waiting for you...</p>
+
+            <div class="envelope" id="envelope">
+                <div class="envelope-back"></div>
+                <div class="letter-preview">
+                    <span>To Someone Special ❤️</span>
+                </div>
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+
+                <button
+                    class="heart-seal"
+                    id="heartSeal"
+                    onclick="openEnvelope()"
+                    aria-label="Open the envelope"
+                >❤️</button>
+            </div>
+
+            <p class="click-text">Click the heart to open your letter</p>
+        </div>
+    </section>
+
+    <!-- LETTER SCREEN -->
+    <section id="letterScreen" class="screen hidden">
+        <article class="letter-card">
+
+<!-- FLOATING HEARTS -->
+<div class="floating-hearts">
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+    <span>♡</span>
+    <span>♥</span>
+</div>
+
+            <div class="decoration">🎄 ✨ ❤️ ✨ 🎄</div>
+
+            <h1>Merry Christmas! vi❤️</h1>
+
+            <p class="greeting">To My Special Someone,</p>
+
+        <div class="letter-content">
+    <p>
+        Hi vi I loveyouu I loveyouu I loveyouuu I loveyouu vi,
+        Merry Christmas sorry vi if hindi kita mabate mismo sa 25 kaya
+        ito nalang muna I hope na sana magustohan mo to.
+    </p>
+
+    <p>
+        Ingat po lage vi ahh mahal na mahal po kita lage mopong
+        tandaan yan vi okey, intindihan? thank youuu po vi 
+        sa lahat I am very happy, grateful and thankful kasi
+        nakilala po kita,
+    </p>
+
+    <p>
+        Miss na miss na po kita gustong gusto na talaga
+        kitang makita, mayakap saka ma kiss sa leeg, sana magkita
+        tayo soon vi para mayakap napo kita ule.
+    </p>
+
+    <p>
+        I may not be beside you this Christmas and New Year,
+        but I want you to know that you are always in my heart and 
+        please remember that you're always special to me.
+
+    </p>
+        I loveyouuu po again Merry Christmas vi enjoy ka po jan
+        sa inyo ahh okay?, always stay happy and positive no matter 
+        how hard life is, kaya natin to vi, I loveyouuu:>. Take care 
+        always and stay safe po vi, I will always be here for you ❤️.
+        
+    </p>
+</div>
+
+
+            <p class="closing">With love,</p>
+            <h2>From your lungss HEHE ❤️</h2>
+
+            <div class="decoration">❄️ ❤️ ❄️</div>
+
+
+
+            <button class="close-button" onclick="closeLetter()">
+                Close Letter
+            </button>
+        </article>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
