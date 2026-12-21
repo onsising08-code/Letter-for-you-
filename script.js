@@ -68,3 +68,41 @@ function closeLetter() {
 
     document.getElementById("heartSeal").disabled = false;
 }
+
+// FLOATING LIGHT-VIOLET HEARTS
+function createVioletHeart() {
+
+    const letterScreen = document.getElementById("letterScreen");
+
+    // Only show hearts when the letter is open
+    if (!letterScreen || letterScreen.classList.contains("hidden")) {
+        return;
+    }
+
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+
+    const hearts = ["♥", "♡", "💜", "♥", "♡"];
+
+    heart.innerHTML = hearts[
+        Math.floor(Math.random() * hearts.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (16 + Math.random() * 25) + "px";
+
+    heart.style.animationDuration =
+        (6 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 11000);
+}
+
+setInterval(createVioletHeart, 700);
+
