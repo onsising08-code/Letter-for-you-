@@ -711,3 +711,55 @@ button:hover {
     }
 }
 
+
+/* PAGE-BY-PAGE LETTER */
+
+.letter-page {
+    display: none;
+    width: 100%;
+    animation: pageFade 0.5s ease;
+}
+
+.letter-page.active {
+    display: block;
+}
+
+.letter-page.hidden {
+    display: none;
+}
+
+.page-number {
+    text-align: center;
+    color: #c08096;
+    font-size: 13px;
+    margin: 25px 0 15px;
+}
+
+.page-navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.page-navigation button {
+    cursor: pointer;
+}
+
+@keyframes pageFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Prevent accidental scrolling between letter pages */
+
+#letterScreen {
+    overflow-y: auto;
+}

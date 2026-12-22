@@ -163,3 +163,40 @@ function createVioletHeart() {
 // CREATE FLOATING HEARTS EVERY 700ms
 
 setInterval(createVioletHeart, 700);
+
+
+// SHOW A SPECIFIC LETTER PAGE
+function showLetterPage(pageNumber) {
+
+    document.querySelectorAll(".letter-page").forEach(page => {
+        page.classList.remove("active");
+        page.classList.add("hidden");
+    });
+
+    const selectedPage = document.getElementById(
+        "letterPage" + pageNumber
+    );
+
+    selectedPage.classList.remove("hidden");
+    selectedPage.classList.add("active");
+
+    // Return to the top of the letter
+    document.getElementById("letterScreen").scrollTop = 0;
+    window.scrollTo(0, 0);
+}
+
+// SHOW PHOTO GALLERY
+function showPhotos() {
+    document.getElementById("letterScreen").classList.add("hidden");
+    document.getElementById("photoScreen").classList.remove("hidden");
+
+    window.scrollTo(0, 0);
+}
+
+// BACK TO LETTER
+function showLetter() {
+    document.getElementById("photoScreen").classList.add("hidden");
+    document.getElementById("letterScreen").classList.remove("hidden");
+
+    showLetterPage(3);
+}
