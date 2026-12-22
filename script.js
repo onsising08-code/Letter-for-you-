@@ -1,16 +1,21 @@
 
 // CHANGE THIS TO YOUR OWN SECRET WORD
-const SECRET_PASSWORD = "18262008";
+const SECRET_PASSWORD = "0208";
 
 // YOUR SUNO SONG LINK
 const SUNO_LINK = "https://suno.com/s/wWaD2b0R4ENGEigs";
 
+
+// ==============================
 // CHECK PASSWORD
+// ==============================
+
 function checkPassword() {
     const input = document.getElementById("passwordInput");
     const error = document.getElementById("errorMessage");
 
     if (input.value.trim().toUpperCase() === SECRET_PASSWORD) {
+
         document.getElementById("passwordScreen")
             .classList.add("hidden");
 
@@ -18,13 +23,16 @@ function checkPassword() {
             .classList.remove("hidden");
 
         error.textContent = "";
+
     } else {
-        error.textContent = "Oops! That's not the secret word. ❤️";
+        error.textContent = "Oops! Wrong password. ❤️";
         input.value = "";
     }
 }
 
+
 // ALLOW ENTER KEY FOR PASSWORD
+
 document.getElementById("passwordInput")
     .addEventListener("keydown", function(event) {
         if (event.key === "Enter") {
@@ -32,8 +40,13 @@ document.getElementById("passwordInput")
         }
     });
 
+
+// ==============================
 // OPEN ENVELOPE
+// ==============================
+
 function openEnvelope() {
+
     const envelope = document.getElementById("envelope");
 
     envelope.classList.add("open");
@@ -41,6 +54,7 @@ function openEnvelope() {
     document.getElementById("heartSeal").disabled = true;
 
     setTimeout(function() {
+
         document.getElementById("envelopeScreen")
             .classList.add("hidden");
 
@@ -48,14 +62,17 @@ function openEnvelope() {
             .classList.remove("hidden");
 
         window.scrollTo(0, 0);
+
     }, 1000);
 }
 
-// PLAY YOUR SUNO SONG
 
-
+// ==============================
 // CLOSE LETTER
+// ==============================
+
 function closeLetter() {
+
     document.getElementById("letterScreen")
         .classList.add("hidden");
 
@@ -67,9 +84,47 @@ function closeLetter() {
     envelope.classList.remove("open");
 
     document.getElementById("heartSeal").disabled = false;
+
+    window.scrollTo(0, 0);
 }
 
-// FLOATING LIGHT-VIOLET HEARTS
+
+// ==============================
+// NEXT: OPEN PHOTO GALLERY
+// ==============================
+
+function showPhotos() {
+
+    document.getElementById("letterScreen")
+        .classList.add("hidden");
+
+    document.getElementById("photoScreen")
+        .classList.remove("hidden");
+
+    window.scrollTo(0, 0);
+}
+
+
+// ==============================
+// BACK: RETURN TO LETTER
+// ==============================
+
+function showLetter() {
+
+    document.getElementById("photoScreen")
+        .classList.add("hidden");
+
+    document.getElementById("letterScreen")
+        .classList.remove("hidden");
+
+    window.scrollTo(0, 0);
+}
+
+
+// ==============================
+// FLOATING VIOLET HEARTS
+// ==============================
+
 function createVioletHeart() {
 
     const letterScreen = document.getElementById("letterScreen");
@@ -104,5 +159,7 @@ function createVioletHeart() {
     }, 11000);
 }
 
-setInterval(createVioletHeart, 700);
 
+// CREATE FLOATING HEARTS EVERY 700ms
+
+setInterval(createVioletHeart, 700);
